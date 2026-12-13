@@ -63,9 +63,14 @@
     "ts-node": "^10.9.2",
     "tsconfig-paths-webpack-plugin": "^4.2.0",
     "tslib": "^2.9.1",
+<<<<<<< HEAD
     "tsx": "^4.23.16",
     "type-fest": "^5.10.0",
     "typescript": "5.9.3",
+=======
+    "type-fest": "^5.10.0",
+    "typescript": "6.0.3",
+>>>>>>> 874e8644f43c17b3cace24e9ffb112cbc58da4ba
     "typescript-eslint": "^8.75.0",
     "unplugin-auto-import": "^21.1.0",
     "unplugin-vue-components": "^32.1.0",
